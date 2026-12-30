@@ -3,10 +3,42 @@
 # Use `abstract: |-` for author-approved text. Blank lines within a block are
 # rendered as source-defined paragraph breaks. Entries without one show the fallback.
 
-- title: Analog Quantum Experiments Meet Automatic Differentiation - from Programs to Atoms
+- title: "Interactive Specification Programming: Verified Software in an Age of Abundant Specifications"
   show: true
   featured: true
   featured_order: 1
+  abstract: |-
+    We propose Interactive Specification Programming (ISP) for a setting in which AI
+    agents write formal specifications at a scale beyond human review and synthesize
+    formally verified software from them. In ISP, programmers discover and refine
+    requirements by investigating selected consequences of a proposed specification.
+    Agents answer inquiries with machine-checked proofs and counterexamples and
+    revise the software in light of the programmer's decisions. We model how
+    programmers designate requirements as commitments to preserve across revisions.
+    We demonstrate ISP in a case study of a verified linear system solver, where an
+    inquiry about accuracy led us to change the solver's return type. We hypothesize
+    that ISP can enable programmers to direct the development of increasingly large
+    verified systems without a proportional increase in review effort.
+  links:
+    - label: paper
+      url: /files/ISP.pdf
+  authors: <u>Yuxiang Peng</u>
+  venue: Manuscript, 2026
+
+- title: Quantum-Inspired Hamiltonian Descent for Radiation Therapy Treatment Planning
+  show: true
+  links:
+    - label: paper
+      url: https://arxiv.org/abs/2611.00989
+  authors: >-
+    Mohammadhossein Mohammadisiahroydi, <u>Yuxiang Peng</u>, Jiaqi Leng,
+    Robabeh Rahimi, Arezoo Modiri, Wei Zou, Tamas Terlaky, Xiaodi Wu
+  venue: Manuscript, 2026
+
+- title: Analog Quantum Experiments Meet Automatic Differentiation - from Programs to Atoms
+  show: true
+  featured: true
+  featured_order: 2
   abstract: |-
     Gradient-based optimization of analog quantum hardware poses a concrete programming
     problem: given an executable experiment P(\theta) that returns only measurement
@@ -38,7 +70,7 @@
       url: https://arxiv.org/abs/2610.36167
   authors: >-
     Yue Shi, Pengyu Liu, <u>Yuxiang Peng</u>
-  venue: Manuscript, 2026
+  venue: Under major revision at ASPLOS 2027
 
 - title: Stateful Governance for Concurrent Agentic Systems
   show: true
@@ -256,7 +288,7 @@
 - title: "SimuQ: A Framework for Programming Quantum Hamiltonian Simulation with Analog Compilation"
   show: true
   featured: true
-  featured_order: 2
+  featured_order: 3
   abstract: |-
     Quantum Hamiltonian simulation, which simulates the evolution of quantum systems
     and probes quantum phenomena, is one of the most promising applications of quantum
@@ -347,7 +379,7 @@
 - title: A Formally Certified End-to-End Implementation of Shor’s Factorization Algorithm
   show: true
   featured: true
-  featured_order: 3
+  featured_order: 4
   abstract: |-
     Quantum computing technology may soon deliver revolutionary improvements in
     algorithmic performance, but these are only useful if computed answers are
