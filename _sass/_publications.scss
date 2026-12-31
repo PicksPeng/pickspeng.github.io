@@ -2,6 +2,14 @@
   margin-top: 1.25rem;
 }
 
+h2 + .publication-list {
+  margin-top: 0;
+
+  .publication-item:first-child {
+    border-top: 0;
+  }
+}
+
 .publication-item {
   margin: 0;
   padding: 1rem 0 1.15rem;

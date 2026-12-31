@@ -27,6 +27,28 @@
 
 - title: Quantum-Inspired Hamiltonian Descent for Radiation Therapy Treatment Planning
   show: true
+  abstract: |-
+    Direct incorporation of dose-volume constraints into inverse radiotherapy
+    planning leads to large mixed-integer optimization problems that accurately
+    represent clinical requirements but are computationally challenging. We develop
+    and evaluate a quantum-inspired approach for automated dose-volume-constrained
+    intensity-modulated radiation therapy (IMRT) and intensity-modulated proton
+    therapy (IMPT) planning. Clinical requirements are formulated as mixed-integer
+    optimization problems, with binary variables representing dose-volume constraint
+    violations. Patient-specific dose-influence matrices are generated at the photon
+    control-point and proton spot levels, and intensities are optimized using
+    Quantum-Inspired Hamiltonian Descent (QIHD). We evaluate QIHD on eight clinical
+    cases: four IMRT (two prostate, one head-and-neck, and one liver) and four IMPT
+    (two lung, one prostate, and one liver). The IMRT formulations contain 27,621 to
+    112,565 variables and are solved in 5 to 32 minutes, while the IMPT formulations
+    contain 69,861 to 221,342 variables and are solved in 11 to 35 minutes on an
+    NVIDIA RTX 4060 GPU. QIHD produces dose distributions satisfying clinical
+    protocols without manual intervention. In comparison, a CPU implementation of
+    Gurobi fails to solve most tested mixed-integer formulations within several
+    hours. These results demonstrate the computational feasibility of
+    GPU-accelerated QIHD for automated photon and proton treatment planning.
+    Prospective clinical validation and implementation of decomposed subproblems on
+    quantum hardware remain future directions.
   links:
     - label: paper
       url: https://arxiv.org/abs/2611.00989
@@ -287,8 +309,6 @@
 
 - title: "SimuQ: A Framework for Programming Quantum Hamiltonian Simulation with Analog Compilation"
   show: true
-  featured: true
-  featured_order: 3
   abstract: |-
     Quantum Hamiltonian simulation, which simulates the evolution of quantum systems
     and probes quantum phenomena, is one of the most promising applications of quantum
@@ -379,7 +399,7 @@
 - title: A Formally Certified End-to-End Implementation of Shor’s Factorization Algorithm
   show: true
   featured: true
-  featured_order: 4
+  featured_order: 3
   abstract: |-
     Quantum computing technology may soon deliver revolutionary improvements in
     algorithmic performance, but these are only useful if computed answers are
